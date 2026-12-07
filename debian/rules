@@ -1,0 +1,50 @@
+#!/usr/bin/make -f
+# SPDX-License-Identifier: BSD-2-Clause
+# Copyright (c) 2026 The Blueberry Pie OS Authors
+
+ifneq ($(shell pwd -P | LC_ALL=C awk '!/^[A-Za-z0-9\/._+~-]+$$/ { bad = 1 } END { print ((bad || NR != 1) ? "bad" : "ok") }'),ok)
+$(error debian/rules: the path of the tree may have only letters, digits and /._+~-: $(CURDIR))
+endif
+ifneq ($(CURDIR),$(shell pwd -P))
+$(error debian/rules: make does not see the path of the tree as the shell does)
+endif
+ifneq ($(shell test -L debian -o -L debian/build -o -L debian/files.new && echo link; \
+	test -d debian/build && find debian/build -mindepth 1 -maxdepth 1 -type l; \
+	test -d debian/build/pie && find debian/build/pie -mindepth 1 -type l \( -xtype d -o \
+		\( ! -path debian/build/pie/bin/install_name_tool ! -path debian/build/pie/bin/otool \) \)),)
+$(error debian/rules: debian, debian/build or something rules.mk writes in it is a symlink)
+endif
+
+include /usr/share/pietoolchain/rules.mk
+
+SRC := $(W)/src
+export PIE_REPRO_SOURCE := $(SRC)
+
+CONFIGURE_FLAGS := --host=aarch64-apple-darwin --build=$(shell uname -m)-pc-linux-gnu \
+	--prefix=/usr --without-filemon --without-makefile
+
+$(OBJ)/.configured:
+	rm -rf $(SRC) && mkdir -p $(SRC) $(OBJ)
+	cd $(SRCROOT) && find . -mindepth 1 -maxdepth 1 ! -name debian ! -name .pc ! -name .git -exec cp -a -t $(SRC) -- {} +
+	cd $(SRC) && find . -type l -exec sh -c 's=$$(pwd -P); for l; do case "$$(realpath -m -- "$$l")" in "$$s"|"$$s"/*) ;; *) echo "debian/rules: $$l leads outside the copy" >&2; exit 1;; esac; done' sh {} +
+	cd $(OBJ) && CC=$(CC) CFLAGS="$(BASE_CFLAGS)" LDFLAGS="$(BASE_LDFLAGS)" \
+		machine=arm64 machine_arch=arm64 \
+		$(SRC)/configure $(CONFIGURE_FLAGS)
+	touch $@
+
+$(OBJ)/.built: $(OBJ)/.configured
+	cd $(OBJ) && sh ./make-bootstrap.sh
+	touch $@
+
+install: $(OBJ)/.built
+	install -d $(ROOT)/usr/bin $(ROOT)/usr/share/man/man1 $(ROOT)/usr/share/mk
+	install -m 755 $(OBJ)/bmake $(ROOT)/usr/bin/bmake
+	ln -sf bmake $(ROOT)/usr/bin/make
+	install -m 644 $(SRC)/bmake.1 $(ROOT)/usr/share/man/man1/
+	ln -sf bmake.1 $(ROOT)/usr/share/man/man1/make.1
+	cp -R $(SRC)/mk/. $(ROOT)/usr/share/mk/
+	set -e; for f in dep doc files inc init lib links man nls obj own prog subdir; do \
+		ln -s $$f.mk $(ROOT)/usr/share/mk/bsd.$$f.mk; \
+	done
+
+.PHONY: install

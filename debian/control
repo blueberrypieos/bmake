@@ -1,0 +1,17 @@
+Source: bmake
+Section: community/devel
+Priority: optional
+Maintainer: Maxwell <maxwell@blueberrypieos.com>
+Build-Depends: pietoolchain-host (>= 0.3.0), pietoolchain-sdk (>= 0.3.1)
+Standards-Version: 4.7.4
+Homepage: https://www.crufty.net/help/sjg/bmake.html
+Vcs-Git: https://github.com/blueberrypieos/bmake.git -b blueberry-pie-os/latest
+Vcs-Browser: https://github.com/blueberrypieos/bmake
+Rules-Requires-Root: no
+
+Package: bmake
+Architecture: darwin-arm64
+Depends: libsystem (>= 1356-3)
+Description: portable BSD make
+ BSD make with portable system makefiles, parallel builds and meta mode.
+ Provides bmake and the make command.

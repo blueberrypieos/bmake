@@ -1,0 +1,499 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: bmake
+Upstream-Contact: Simon J. Gerraty <sjg@NetBSD.org>
+Source: https://www.crufty.net/ftp/pub/sjg/bmake-20260912.tar.gz
+Files-Excluded: *
+Files-Included:
+ LICENSE
+ Makefile.config.in
+ VERSION
+ arch.c
+ bmake.1
+ buf.c
+ buf.h
+ compat.c
+ cond.c
+ config.h.in
+ configure
+ dir.c
+ dir.h
+ for.c
+ hash.c
+ hash.h
+ install-sh
+ job.c
+ job.h
+ lst.c
+ lst.h
+ main.c
+ make-bootstrap.sh.in
+ make-conf.h
+ make.c
+ make.h
+ make_malloc.c
+ make_malloc.h
+ meta.c
+ meta.h
+ metachar.c
+ metachar.h
+ mk/*
+ parse.c
+ pathnames.h
+ ranlib.h
+ sigcompat.c
+ str.c
+ str.h
+ stresep.c
+ suff.c
+ targ.c
+ trace.c
+ trace.h
+ unit-tests/Makefile.config.in
+ util.c
+ var.c
+ wait.h
+
+Files: debian/*
+Copyright: 2026 The Blueberry Pie OS Authors
+License: BSD-2-Clause
+
+Files: LICENSE
+ Makefile.config.in
+ VERSION
+ config.h.in
+ debian/build/obj/config.h
+ make-bootstrap.sh.in
+ mk/ChangeLog
+ mk/FILES
+ mk/README
+ mk/dep.mk
+ mk/doc.mk
+ mk/final.mk
+ mk/lib.mk
+ mk/man.mk
+ mk/nls.mk
+ mk/own.mk
+ mk/prog.mk
+ mk/sys/AIX.mk
+ mk/sys/Darwin.mk
+ mk/sys/HP-UX.mk
+ mk/sys/IRIX.mk
+ mk/sys/Linux.mk
+ mk/sys/NetBSD.mk
+ mk/sys/OSF1.mk
+ mk/sys/OpenBSD.mk
+ mk/sys/SCO_SV.mk
+ mk/sys/SunOS.mk
+ mk/sys/UnixWare.mk
+ ranlib.h
+ unit-tests/Makefile.config.in
+ util.c
+Copyright: 1993-2026 Simon J Gerraty
+ 2020-2021 Roland Illig <rillig@NetBSD.org>
+ 2009-2016 Juniper Networks, Inc.
+ 2009 John Birrell
+ 1997-2026 The NetBSD Foundation, Inc.
+ 1998 Todd C. Miller <Todd.Miller@courtesan.com>
+ 1989 Berkeley Softworks
+ 1988-1990, 1992-1993 The Regents of the University of California
+ 1988-1989 Adam de Boor
+License: BSD-3-Clause
+
+Files: arch.c
+ main.c
+ make.c
+ make.h
+ parse.c
+ str.c
+ suff.c
+ targ.c
+ var.c
+Copyright: 1988-1990, 1993 The Regents of the University of California
+ 1989 Berkeley Softworks
+License: BSD-3-Clause and BSD-4-Clause-UC
+
+Files: bmake.1
+ pathnames.h
+ stresep.c
+Copyright: 1990, 1993 The Regents of the University of California
+License: BSD-3-Clause
+
+Files: buf.c
+ buf.h
+ compat.c
+ cond.c
+ dir.c
+ dir.h
+ hash.c
+ hash.h
+ job.c
+ job.h
+ lst.h
+ make-conf.h
+Copyright: 1988-1990 The Regents of the University of California
+ 1988-1989 Adam de Boor
+ 1989 Berkeley Softworks
+License: BSD-3-Clause and BSD-4-Clause-UC
+
+Files: configure
+Copyright: 1992-1996, 1998-2017, 2020-2023 Free Software Foundation, Inc.
+License: FSFUL
+
+Files: for.c
+Copyright: 1992 The Regents of the University of California
+License: BSD-3-Clause
+
+Files: install-sh
+ mk/install-sh
+Copyright: 1993-2023 Simon J. Gerraty
+License: BSD-2-Clause
+
+Files: lst.c
+Copyright: 1988-1990, 1993 The Regents of the University of California
+License: BSD-3-Clause
+
+Files: make_malloc.c
+ make_malloc.h
+Copyright: 2009 The NetBSD Foundation, Inc.
+License: BSD-2-Clause
+
+Files: meta.c
+Copyright: 2009-2016 Juniper Networks, Inc.
+ 2009 John Birrell
+License: BSD-2-Clause
+
+Files: meta.h
+Copyright: 2009-2010 Juniper Networks, Inc.
+License: BSD-3-Clause
+
+Files: metachar.c
+ metachar.h
+Copyright: 2015 The NetBSD Foundation, Inc.
+License: BSD-2-Clause
+
+Files: mk/auto.dep.mk
+Copyright: 2010-2021 Simon J. Gerraty
+License: BSD-2-Clause
+
+Files: mk/auto.obj.mk
+Copyright: 2004-2025 Simon J. Gerraty
+License: BSD-2-Clause
+
+Files: mk/autoconf.mk
+Copyright: 1996-2024 Simon J. Gerraty
+License: BSD-2-Clause
+
+Files: mk/autodep.mk
+Copyright: 1999-2024 Simon J. Gerraty
+License: BSD-2-Clause
+
+Files: mk/cc-wrap.mk
+ mk/posix.mk
+Copyright: 2022 Simon J. Gerraty
+License: BSD-2-Clause
+
+Files: mk/ccm.dep.mk
+ mk/suffixes.mk
+Copyright: 2024 Simon J. Gerraty
+License: BSD-2-Clause
+
+Files: mk/compiler.mk
+Copyright: 2019 Simon J. Gerraty
+License: BSD-2-Clause
+
+Files: mk/cython.mk
+Copyright: 2014-2024 Simon J. Gerraty
+License: BSD-2-Clause
+
+Files: mk/dirdeps-cache-update.mk
+Copyright: 2020 Simon J. Gerraty
+License: BSD-2-Clause
+
+Files: mk/dirdeps-options.mk
+Copyright: 2018-2022 Simon J. Gerraty
+License: BSD-2-Clause
+
+Files: mk/dirdeps-targets.mk
+Copyright: 2019-2020 Simon J. Gerraty
+License: BSD-2-Clause
+
+Files: mk/dirdeps.mk
+Copyright: 2010-2026 Simon J. Gerraty
+ 2010-2018 Juniper Networks, Inc.
+License: BSD-2-Clause
+
+Files: mk/dirdeps2dplibs.mk
+ mk/sys/Cygwin.mk
+ mk/sys/Generic.mk
+Copyright: 1993-2026 Simon J Gerraty
+ 2020-2021 Roland Illig <rillig@NetBSD.org>
+ 2009-2016 Juniper Networks, Inc.
+ 2009 John Birrell
+ 1997-2026 The NetBSD Foundation, Inc.
+ 1998 Todd C. Miller <Todd.Miller@courtesan.com>
+ 1989 Berkeley Softworks
+ 1988-1990, 1992-1993 The Regents of the University of California
+ 1988-1989 Adam de Boor
+License: BSD-2-Clause
+
+Files: mk/dpadd.mk
+Copyright: 2004-2023 Simon J. Gerraty
+License: BSD-2-Clause
+
+Files: mk/files.mk
+Copyright: 2017 Simon J. Gerraty
+License: BSD-2-Clause
+
+Files: mk/gendirdeps.mk
+Copyright: 2011-2026 Simon J. Gerraty
+ 2010-2018 Juniper Networks, Inc.
+License: BSD-2-Clause
+
+Files: mk/genfiles.mk
+ mk/rust.mk
+Copyright: 2024-2026 Simon J. Gerraty
+License: BSD-2-Clause
+
+Files: mk/host-target.mk
+Copyright: 2007-2023 Simon J. Gerraty
+License: BSD-2-Clause
+
+Files: mk/host.libnames.mk
+ mk/libnames.mk
+Copyright: 2007-2009 Simon J. Gerraty
+License: BSD-2-Clause
+
+Files: mk/inc.mk
+Copyright: 2008 Simon J. Gerraty
+License: BSD-2-Clause
+
+Files: mk/init.mk
+ mk/subdir.mk
+Copyright: 2002-2024 Simon J. Gerraty
+License: BSD-2-Clause
+
+Files: mk/install-mk
+ wait.h
+Copyright: 1994-2025 Simon J. Gerraty
+License: BSD-2-Clause
+
+Files: mk/install-new.mk
+ mk/rst2htm.mk
+ mk/sys.clean-env.mk
+ mk/sys.debug.mk
+Copyright: 2009 Simon J. Gerraty
+License: BSD-2-Clause
+
+Files: mk/java.mk
+Copyright: 1998-2001 Simon J. Gerraty
+License: BSD-2-Clause
+
+Files: mk/jobs.mk
+ mk/options.mk
+Copyright: 2012-2025 Simon J. Gerraty
+License: BSD-2-Clause
+
+Files: mk/ldorder.mk
+Copyright: 2015 Simon J. Gerraty
+License: BSD-2-Clause
+
+Files: mk/libs.mk
+ mk/prlist.mk
+ mk/progs.mk
+ mk/scripts.mk
+Copyright: 2006 Simon J. Gerraty
+License: BSD-2-Clause
+
+Files: mk/links.mk
+Copyright: 2005-2024 Simon J. Gerraty
+License: BSD-2-Clause
+
+Files: mk/manifest.mk
+Copyright: 2014 Simon J. Gerraty
+License: BSD-2-Clause
+
+Files: mk/meta.autodep.mk
+Copyright: 2010-2026 Simon J. Gerraty
+License: BSD-2-Clause
+
+Files: mk/meta.stage.mk
+Copyright: 2011-2026 Simon J. Gerraty
+License: BSD-2-Clause
+
+Files: mk/meta.subdir.mk
+Copyright: 2010 Simon J. Gerraty
+License: BSD-2-Clause
+
+Files: mk/meta.sys.mk
+Copyright: 2010-2023 Simon J. Gerraty
+License: BSD-2-Clause
+
+Files: mk/meta2deps.py
+Copyright: 2011-2025 Simon J. Gerraty
+ 2011-2017 Juniper Networks, Inc.
+License: BSD-2-Clause
+
+Files: mk/meta2deps.sh
+Copyright: 2011-2025 Simon J. Gerraty
+ 2010-2013 Juniper Networks, Inc.
+License: BSD-2-Clause
+
+Files: mk/mk-files.txt
+Copyright: Crufty.NET
+License: BSD-3-Clause
+
+Files: mk/mkopt.sh
+Copyright: 2014-2025 Simon J. Gerraty
+License: BSD-2-Clause
+
+Files: mk/newlog.sh
+Copyright: 1993-2025 Simon J. Gerraty
+License: BSD-2-Clause
+
+Files: mk/obj.mk
+Copyright: 1999-2010 Simon J. Gerraty
+License: BSD-2-Clause
+
+Files: mk/setopts.sh
+Copyright: 1995-2025 Simon J. Gerraty
+License: BSD-2-Clause
+
+Files: mk/srctop.mk
+Copyright: 2012 Simon J. Gerraty
+License: BSD-2-Clause
+
+Files: mk/stage-install.sh
+Copyright: 2013-2020 Simon J. Gerraty
+License: BSD-2-Clause
+
+Files: mk/sys.dependfile.mk
+ mk/sys.dirdeps.mk
+Copyright: 2012-2023 Simon J. Gerraty
+License: BSD-2-Clause
+
+Files: mk/sys.mk
+ mk/sys.vars.mk
+Copyright: 2003-2023 Simon J. Gerraty
+License: BSD-2-Clause
+
+Files: mk/target-flags.mk
+Copyright: 1998-2002 Simon J. Gerraty
+License: BSD-2-Clause
+
+Files: mk/top.mk
+Copyright: 2026 Simon J. Gerraty
+License: BSD-2-Clause
+
+Files: mk/warnings.mk
+Copyright: 2002-2023 Simon J. Gerraty
+License: BSD-2-Clause
+
+Files: mk/whats.mk
+Copyright: 2014-2020 Simon J. Gerraty
+License: BSD-2-Clause
+
+Files: mk/yacc.mk
+Copyright: 1999-2011 Simon J. Gerraty
+License: BSD-2-Clause
+
+Files: sigcompat.c
+Copyright: 1994-2025 Simon J. Gerraty
+ 1989 The Regents of the University of California
+License: BSD-2-Clause and BSD-4-Clause-UC
+
+Files: str.h
+Copyright: 2021 The NetBSD Foundation, Inc.
+License: BSD-2-Clause
+
+Files: trace.c
+ trace.h
+Copyright: 2000 The NetBSD Foundation, Inc.
+License: BSD-2-Clause
+
+License: BSD-2-Clause
+ Redistribution and use in source and binary forms, with or without
+ modification, are permitted provided that the following conditions are
+ met:
+ .
+ 1. Redistributions of source code must retain the above copyright
+ notice, this list of conditions and the following disclaimer.
+ .
+ 2. Redistributions in binary form must reproduce the above copyright
+ notice, this list of conditions and the following disclaimer in the
+ documentation and/or other materials provided with the distribution.
+ .
+ THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS
+ IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED
+ TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A
+ PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+ HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+ SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED
+ TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR
+ PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF
+ LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
+ NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+License: BSD-3-Clause
+ Redistribution and use in source and binary forms, with or without
+ modification, are permitted provided that the following conditions
+ are met:
+ .
+ 1. Redistributions of source code must retain the above copyright
+ notice, this list of conditions and the following disclaimer.
+ .
+ 2. Redistributions in binary form must reproduce the above
+ copyright notice, this list of conditions and the following
+ disclaimer in the documentation and/or other materials provided
+ with the distribution.
+ .
+ 3. Neither the name of the copyright holder nor the names of its
+ contributors may be used to endorse or promote products derived
+ from this software without specific prior written permission.
+ .
+ THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND
+ CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES,
+ INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF
+ MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+ DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS
+ BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL,
+ EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED
+ TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+ DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON
+ ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR
+ TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF
+ THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF
+ SUCH DAMAGE.
+
+License: BSD-4-Clause-UC
+ Redistribution and use in source and binary forms, with or without
+ modification, are permitted provided that the following conditions
+ are met:
+ 1. Redistributions of source code must retain the above copyright
+    notice, this list of conditions and the following disclaimer.
+ 2. Redistributions in binary form must reproduce the above copyright
+    notice, this list of conditions and the following disclaimer in the
+    documentation and/or other materials provided with the distribution.
+ 3. All advertising materials mentioning features or use of this software
+    must display the following acknowledgement:
+         This product includes software developed by the University of
+         California, Berkeley and its contributors.
+ 4. Neither the name of the University nor the names of its contributors
+    may be used to endorse or promote products derived from this software
+    without specific prior written permission.
+ .
+ THIS SOFTWARE IS PROVIDED BY THE REGENTS AND CONTRIBUTORS ``AS IS'' AND
+ ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+ IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE
+ ARE DISCLAIMED.  IN NO EVENT SHALL THE REGENTS OR CONTRIBUTORS BE LIABLE
+ FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+ DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS
+ OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION)
+ HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT
+ LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY
+ OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF
+ SUCH DAMAGE.
+
+License: FSFUL
+ This configure script is free software; the Free Software Foundation
+ gives unlimited permission to copy, distribute and modify it.
